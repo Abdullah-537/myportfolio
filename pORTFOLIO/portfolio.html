@@ -1,0 +1,38 @@
+import ParticleCanvas from "@/components/ParticleCanvas";
+import CustomCursor from "@/components/CustomCursor";
+import Navbar from "@/components/Navbar";
+import HeroSection from "@/components/HeroSection";
+import FlowSection from "@/components/FlowSection";
+import FutureSection from "@/components/FutureSection";
+import EmergencySection from "@/components/EmergencySection";
+import ParallaxSection from "@/components/ParallaxSection";
+import TimelineSection from "@/components/TimelineSection";
+import ManifestoSection from "@/components/ManifestoSection";
+import Footer from "@/components/Footer";
+
+export default function Index() {
+  return (
+    <div className="relative min-h-screen bg-background overflow-x-hidden">
+      {/* Persistent layers */}
+      <ParticleCanvas />
+      <CustomCursor />
+      <div className="noise-overlay" />
+      <div className="scan-line" />
+
+      {/* Navigation */}
+      <Navbar />
+
+      {/* Page sections */}
+      <main>
+        <HeroSection />
+        <FlowSection />
+        <FutureSection />
+        <EmergencySection />
+        <ParallaxSection />
+        <TimelineSection />
+        <ManifestoSection />
+        <Footer />
+      </main>
+    </div>
+  );
+}
